@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "minValid": 4,
+  "scale": [
+    {"value":1,"label":"Very Poor","meaning":"Capability does not exist or is seriously inadequate"},
+    {"value":2,"label":"Poor","meaning":"Capability exists minimally but is largely ineffective"},
+    {"value":3,"label":"Fair","meaning":"Capability exists but is inconsistently implemented"},
+    {"value":4,"label":"Good","meaning":"Capability is established and consistently implemented"},
+    {"value":5,"label":"Excellent","meaning":"Capability is highly effective, measured and continuously improved"}
+  ],
+  "bands": [
+    {"name":"Critical","min":0,"color":"#8F2F0E","meaning":"Serious weaknesses requiring intervention"},
+    {"name":"Vulnerable","min":40,"color":"#D1561B","meaning":"Significant gaps affecting performance"},
+    {"name":"Developing","min":60,"color":"#EE8A4F","meaning":"Some capabilities exist but need strengthening"},
+    {"name":"Healthy","min":75,"color":"#F6AD83","meaning":"Strong foundations with improvement opportunities"},
+    {"name":"Optimised","min":90,"color":"#FBCFB0","meaning":"Mature capabilities with continuous improvement"}
+  ],
+  "dimensions": [
+    {"id":"strategy","name":"Strategy & Business Model","guide":"Does the business have a clear direction, a viable model and a coherent strategy for achieving its objectives?","questions":[
+      "How clearly defined are your business vision, purpose and long-term objectives?",
+      "How clearly defined is your business model, including how the business creates, delivers and captures value?",
+      "How clearly identified are your target market, value proposition and primary sources of competitive advantage?",
+      "How effectively does your business translate its long-term aspirations into measurable annual and quarterly objectives?",
+      "How effectively are business priorities established, communicated and aligned with available resources?",
+      "How regularly does the business review its strategy and make adjustments based on performance and changes in the business environment?"]},
+    {"id":"market","name":"Market & Customers","guide":"Does the business understand its market, customers and competitive environment well enough to remain relevant?","questions":[
+      "How well does your business understand the needs, preferences and purchasing behaviour of its target customers?",
+      "How systematically does your business research market trends, customer demands and emerging opportunities?",
+      "How clearly differentiated is your product or service from competing alternatives in the market?",
+      "How effectively does your business collect and use customer feedback to improve its offerings?",
+      "How effectively does your business attract, satisfy and retain its existing customers?",
+      "How well does your business measure customer satisfaction, repeat purchases and customer loyalty?"]},
+    {"id":"marketing","name":"Marketing & Sales","guide":"Can the business consistently generate demand, convert prospects and grow revenue?","questions":[
+      "How clearly defined and documented is your marketing and customer acquisition strategy?",
+      "How consistently does your business generate qualified leads and sales opportunities?",
+      "How effective is your sales process at converting prospects into paying customers?",
+      "How systematically does your business manage its sales pipeline, follow-ups and customer relationships?",
+      "How effectively does your business measure the performance and return on investment of its marketing and sales activities?",
+      "How predictable and diversified are your business's revenue streams?"]},
+    {"id":"finance","name":"Financial Health","guide":"Is the business financially stable, profitable and capable of managing its resources responsibly?","questions":[
+      "How accurately and consistently does your business record and monitor its income, expenses, assets and liabilities?",
+      "How effectively does your business monitor cash flow and ensure it has sufficient funds to meet its financial obligations?",
+      "How well does your business understand and monitor its profitability, margins and overall financial performance?",
+      "How effectively does your business prepare and manage budgets, financial forecasts and financial targets?",
+      "How effectively does your business control operating costs and allocate financial resources to its most important priorities?",
+      "How effectively does your business manage its working capital, funding requirements and financial risks to support continuity and growth?"]},
+    {"id":"operations","name":"Operations","guide":"Can the business consistently deliver quality products or services efficiently and reliably?","questions":[
+      "How clearly defined and documented are the core processes required to run your business?",
+      "How efficiently does your business utilise its people, equipment, materials, time and other operating resources?",
+      "How consistently does your business deliver products or services that meet established quality standards and customer expectations?",
+      "How effectively does your business monitor operational performance, productivity and service delivery timelines?",
+      "How effectively does your business identify, resolve and prevent recurring operational problems and bottlenecks?",
+      "How well can your business maintain consistent operations without excessive dependence on the owner or a few key individuals?"]},
+    {"id":"people","name":"Leadership & People","guide":"Does the business have the leadership, people and organisational capabilities required to achieve its objectives?","questions":[
+      "How clearly defined are the organisational structure, reporting relationships and decision-making responsibilities within your business?",
+      "How effectively does business leadership communicate direction, set expectations and guide the organisation towards its objectives?",
+      "How effectively does your business attract, recruit and retain people with the competencies required for its operations and growth?",
+      "How clearly defined are employees' roles, responsibilities, performance expectations and accountability measures?",
+      "How systematically does your business develop employees' skills, capabilities and leadership potential?",
+      "How effectively does your business measure individual and team performance and address performance gaps?"]},
+    {"id":"systems","name":"Systems & Governance","guide":"Does the business have the systems, controls and safeguards required to operate reliably and protect its interests?","questions":[
+      "How effectively does your business use appropriate technology and digital tools to improve productivity and operational efficiency?",
+      "How well integrated are your business systems for managing information, transactions, customers and operational activities?",
+      "How effectively does your business maintain accurate, accessible and secure business records and management information?",
+      "How clearly established and consistently implemented are your business policies, procedures and internal controls?",
+      "How effectively does your business identify, assess and manage financial, operational, legal, regulatory and reputational risks?",
+      "How adequately does your business meet applicable legal, statutory, tax, employment and industry regulatory requirements?"]},
+    {"id":"growth","name":"Growth & Sustainability","guide":"Is the business positioned to identify opportunities, adapt to change, scale and sustain long-term performance?","questions":[
+      "How effectively does your business identify, evaluate and pursue new market and growth opportunities?",
+      "How consistently does your business improve existing products, services and business processes or develop new offerings?",
+      "How prepared is your business to increase its operational capacity and serve a larger customer base without compromising quality or profitability?",
+      "How effectively does your business develop strategic partnerships and relationships that strengthen its market position and growth potential?",
+      "How resilient is your business in responding to economic changes, market disruptions, competitive pressures and unexpected challenges?",
+      "How adequately has your business established succession, continuity and long-term sustainability arrangements that reduce dependence on its current owner or leadership?"]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "phoszade-business-health-check",
+  "version": "1.0.0",
+  "description": "Phoszade Business Health Check: Business Performance & Growth Readiness Assessment",
+  "main": "server/server.js",
+  "scripts": { "start": "node server/server.js", "test": "node --test tests/*.test.js" },
+  "license": "ISC"
+}

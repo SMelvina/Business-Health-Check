@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phoszade Business Health Check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <button type="button" class="brand" id="brandBtn">Phoszade Business Health Check</button>
+    <span class="top-meta" id="topMeta">Welcome</span>
+  </div>
+</header>
+<main id="app" tabindex="-1"><section class="surface"><p class="sub">Loading…</p></section></main>
+<dialog id="resetDialog" class="modal" aria-labelledby="resetTitle">
+  <p class="eyebrow">Start Over</p>
+  <h2 id="resetTitle">Reset progress?</h2>
+  <p class="sub">This will clear your current answers and return you to the beginning.</p>
+  <div class="modal-actions">
+    <button type="button" class="btn ghost" id="cancelReset">Cancel</button>
+    <button type="button" class="btn primary" id="confirmReset">Reset &amp; start afresh</button>
+  </div>
+</dialog>
+<footer class="foot">Phoszade &middot; Business Performance &amp; Growth Readiness Assessment</footer>
+<noscript><main><section class="surface"><p>This assessment needs JavaScript.</p></section></main></noscript>
+<script src="app.js"></script>
+</body>
+</html>
