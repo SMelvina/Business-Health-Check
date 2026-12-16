@@ -672,3 +672,5 @@ li { margin: 0.35em 0; }
   gap: 14px;
   flex-wrap: wrap;
 }
+
+main:focus, main:focus-visible { outline: none; }
