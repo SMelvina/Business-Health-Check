@@ -141,7 +141,9 @@ async function submit() {
   try {
     const r = await fetch('/api/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ responses: ans }) });
     const j = await r.json(); if (!r.ok) throw new Error(j.error);
-    sessionStorage.setItem('rid', j.id); results(j.id);
+    sessionStorage.setItem('rid', j.id);
+    if (j.result) sessionStorage.setItem('result:' + j.id, JSON.stringify(j.result));
+    results(j.id);
   } catch (e) {
     show('Submission Issue',
       el('h1', {}, 'Your results could not be prepared'),
@@ -167,9 +169,17 @@ function wheel(ds) {
 }
 
 async function results(id) {
-  const r = await fetch('/api/results/' + id);
-  if (!r.ok) { sessionStorage.removeItem('rid'); return welcome(); }
-  const R = await r.json(), by = Object.fromEntries(R.dimensions.map(d => [d.id, d]));
+  let R;
+  const cached = sessionStorage.getItem('result:' + id);
+  if (cached) {
+    try { R = JSON.parse(cached); } catch {}
+  }
+  if (!R) {
+    const r = await fetch('/api/results/' + id);
+    if (!r.ok) { sessionStorage.removeItem('rid'); return welcome(); }
+    R = await r.json();
+  }
+  const by = Object.fromEntries(R.dimensions.map(d => [d.id, d]));
   const li = x => el('li', {}, `${by[x].name} (${by[x].pct.toFixed(1)}%, ${by[x].band.name})`);
   const card = d => el('article', { class: 'card' }, el('h3', {}, d.name),
     el('p', { class: 'meta' }, d.scored ? `${d.pct.toFixed(1)}%, ${d.band.name}` : 'Not scored'),
@@ -198,6 +208,8 @@ async function results(id) {
 function resetAll() {
   clearTimeout(timer);
   timer = null;
+  const rid = sessionStorage.getItem('rid');
+  if (rid) sessionStorage.removeItem('result:' + rid);
   sessionStorage.removeItem('rid');
   ans = [];
   i = 0;
